@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /legal-notice
+Disallow: /data-protection

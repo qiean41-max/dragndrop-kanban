@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+html,
+body,
+#root {
+  @apply bg-gray-100 text-black box-border;
+}
+
+.dark html,
+.dark body,
+.dark #root {
+  @apply bg-[#2b2d30] text-white box-border;
+}
+
+@layer components {
+  .task {
+    @apply
+    text-gray-800
+    font-bold
+    dark:bg-primary-dark
+    dark:text-gray-300
+    dark:font-normal
+    p-2.5
+    h-[80px]
+    min-h-[80px]
+    w-[300px]
+    max-w-[350px]
+    border-2
+    rounded-2xl
+    cursor-grab
+    mt-4
+    flex
+    items-center
+    justify-between;
+
+    border-color: var(--border-color, #CCCCCC)
+  }
+  .task:hover {
+    border-color: var(--hover-border-color, #000000); 
+}
+  
+
+}
